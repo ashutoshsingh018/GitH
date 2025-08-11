@@ -1,0 +1,1 @@
+3 interfaces in collections framework are List,Set,Map
